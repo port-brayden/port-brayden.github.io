@@ -1,0 +1,60 @@
+/* Project folders */
+#portfolio a.folder {
+	display: block;
+	padding: 1.5em 0.5em;
+	border-radius: 10px;
+	text-decoration: none;
+	color: inherit;
+	transition: background-color .2s, transform .2s;
+}
+#portfolio a.folder:hover,
+#portfolio a.folder:focus-visible {
+	background-color: #232923;
+	color: inherit !important;
+	transform: translateY(-5px);
+}
+.folder-icon { display: block; width: 110px; max-width: 70%; margin: 0 auto 1em; }
+#portfolio .folder h3 { font-size: 1.15em; margin-bottom: 0.25em; overflow-wrap: anywhere; }
+#portfolio .folder p { margin: 0; }
+
+/* One continuous page: same colour everywhere, no dividing lines */
+.wrapper.style1, .wrapper.style2, .wrapper.style3, .wrapper.style4 {
+	background-color: #181c18;
+	background-image: none;
+	box-shadow: none;
+}
+#top { background-image: url("../../images/background.jpg"); }
+
+/* Centred terminal */
+.terminal { max-width: 800px; margin: 0 auto; }
+
+/* Folder and project pages */
+.subpage { min-height: calc(100vh - 3.5em); }
+.tabs {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 1.5em;
+	text-align: left;
+}
+.tabs a.tab {
+	display: block;
+	overflow: hidden;
+	background: #0c0f0c;
+	border: 1px solid #343c34;
+	border-radius: 10px;
+	color: #b4bcb4;
+	text-decoration: none;
+	transition: transform .2s, border-color .2s;
+}
+.tabs a.tab:hover, .tabs a.tab:focus-visible {
+	transform: translateY(-5px);
+	border-color: #5fd38d;
+	color: #d5ddd5 !important;
+}
+.tab .terminal-bar span:nth-child(-n+3) { flex: none; }
+.tab-body { display: block; padding: 1.25em; }
+.tab-body strong { display: block; font-size: 1.15em; }
+.tab-body span { display: block; }
+.shot { display: block; max-width: 100%; border-radius: 8px; }
+.subpage .terminal { text-align: left; }
+.subpage .terminal-body h1 { font-size: 2em; font-weight: 700; margin-bottom: 0.6em; }
