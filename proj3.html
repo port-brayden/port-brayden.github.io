@@ -1,0 +1,78 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Network Security - Brayden H</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/folders.css" />
+	</head>
+	<body>
+
+		<nav id="nav">
+			<ul class="container">
+				<li><a href="index.html#top">Top</a></li>
+				<li><a href="index.html#portfolio">Portfolio</a></li>
+				<li><a href="index.html#contact">Contact</a></li>
+			</ul>
+		</nav>
+
+		<article class="wrapper style3 subpage">
+			<div class="container">
+				<p><a href="index.html#portfolio">cd ..</a></p>
+				<div class="terminal">
+					<div class="terminal-bar"><span></span><span></span><span></span><em>assignment-3.md</em></div>
+					<div class="terminal-body">
+						<h1>Network Security Assignment 2 - Security Policies & Implementation </h1>
+
+						<div class="cmd">cat overview.txt</div>
+						<br>
+						<div class="out">This assignment had us review a set of clients needs, in the form of plain english rules that they wanted implemented, eg. "Blocks: Communication channels between the Technology & Innovation and Corporate Services departments."</div>
+
+						<div class="cmd">cat steps.txt</div>
+						<br>
+						<div class="out">Initially I created an address object table, this is made up of fake subnets that form the departments of the business.</div>
+						<img class="shot" src="images/a3p1.png" alt="" />
+						<br>
+						<br>
+						<br>
+						<div class="out">I then added all of the departments to a group for simplicity.</div>
+						<img class="shot" src="images/a3p2.png" alt="" />
+						<br>
+						<br>
+						<br>
+						<div class="out">Next, I mapped out the firewall rules that I wanted to implement to adhere to the assignment specs</div>
+						<img class="shot" src="images/a3p3.png" alt="" />
+						<br>
+						<br>
+						<br>
+						<div class="out">Here I made a web filter profile to the specs of the assignment. I made use of FortiGaurd category based filter to do this.</div>
+						<img class="shot" src="images/a3p4.png" alt="" />
+						<br>
+						<br>
+						<br>
+						<div class="out">Then my app control profiles, similar to the web filter although this time including a window of time where staff can use social media on the network.</div>						
+						<img class="shot" src="images/a3p5.png" alt="" />
+						<img class="shot" src="images/a3p6.png" alt="" />
+						<br>
+						<br>
+						<br>
+						<div class="out">Here is my complete set of firewall rules. I have omitted creating each as my report spanned 20 or so pages. This table provides a good summary of what each rule does. My main goal was - Block all communication, and then have each rule allow what is required. This ensures that at the end, my implicit deny rule catches anything outside of the allow rules that I made.</div>
+						<img class="shot" src="images/a3p7.png" alt="" />
+						<br>
+						<br>
+
+						<div class="cmd">cat lessons.txt</div>
+						<br>
+						<div class="out">Really enjoyed having to think about which departments should be able to have access to eachother, keeping it to the assignment specs was a good challenge as I had to review my rules several times to ensure I did not accidentally allow any communication between restricted departments.</div>
+
+				
+					
+						
+					</div>
+				</div>
+			</div>
+		</article>
+
+	</body>
+</html>
