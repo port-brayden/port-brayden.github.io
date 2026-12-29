@@ -58,3 +58,10 @@
 .shot { display: block; max-width: 100%; border-radius: 8px; }
 .subpage .terminal { text-align: left; }
 .subpage .terminal-body h1 { font-size: 2em; font-weight: 700; margin-bottom: 0.6em; }
+
+
+/* Large tabs: 3 across, taller */
+.tabs.tabs-large { grid-template-columns: repeat(3, 1fr); }
+.tabs.tabs-large a.tab { min-height: 24em; }
+@media (max-width: 980px) { .tabs.tabs-large { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 736px) { .tabs.tabs-large { grid-template-columns: 1fr; } }
